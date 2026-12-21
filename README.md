@@ -1,52 +1,40 @@
 <div align="center">
 
-<!-- HERO CARD (Emerald/Teal GitSkins-inspired banner) -->
-<table width="100%">
+<!-- HERO TERMINAL / PROFILE HEADER -->
+<table>
   <tr>
-    <td bgcolor="#062826" style="padding: 20px; border-radius: 12px;">
-      <table width="100%">
-        <tr>
-          <td width="92" valign="middle">
-            <img src="https://github.com/SC-Createss.png" width="84" height="84" alt="Saloni Choudhary" />
-          </td>
-          <td valign="middle">
-            <code>@SC-Createss</code><br/>
-            <strong style="font-size: 24px;">Saloni Choudhary</strong><br/>
-            <em>Aspiring Data Analyst · Cleaning messy data & turning it into clear insights.</em><br/><br/>
-            <img src="https://img.shields.io/badge/Python-042f2e?style=flat-square&labelColor=0f766e&color=2dd4bf" />
-            <img src="https://img.shields.io/badge/SQL%20%2F%20MySQL-042f2e?style=flat-square&labelColor=0f766e&color=2dd4bf" />
-            <img src="https://img.shields.io/badge/Power%20BI-042f2e?style=flat-square&labelColor=0f766e&color=2dd4bf" />
-            <img src="https://img.shields.io/badge/Excel-042f2e?style=flat-square&labelColor=0f766e&color=2dd4bf" />
-          </td>
-          <td align="right" valign="top">
-            <strong>9.5 CGPA</strong><br/>
-            <small>BCA · Bhopal, India</small>
-          </td>
-        </tr>
-      </table>
+    <td align="center">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1100&color=2DD4BF¢er=true&vCenter=true&width=760&lines=saloni@bhopal:~%24+init+profile;Aspiring+Data+Analyst+%7C+BCA+9.5+CGPA;Data+Cleaning+%C2%B7+SQL+%C2%B7+Power+BI" alt="Terminal Header" />
+      <br/>
+      <a href="https://github.com/SC-Createss">
+        <img src="https://github.com/SC-Createss.png" width="96" height="96" alt="SC-Createss Avatar" />
+      </a>
+      <br/>
+      <sub><kbd>@SC-Createss</kbd> · <kbd>Bhopal, India</kbd> · <kbd>BCA · 9.5 CGPA</kbd></sub>
+      <br/><br/>
+      <a href="https://github.com/SC-Createss">
+        <img src="https://img.shields.io/badge/GitHub-SC--Createss-042f2e?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="GitHub" />
+      </a>
+      <img src="https://img.shields.io/badge/Focus-Data%20Cleaning%20%26%20BI-042f2e?style=for-the-badge&logo=databricks&logoColor=2dd4bf" alt="Focus" />
+      <img src="https://img.shields.io/badge/Collab-Active%20GitHub-042f2e?style=for-the-badge&logo=git&logoColor=2dd4bf" alt="Collab" />
     </td>
   </tr>
 </table>
 
-<!-- CONTRIBUTION SKYLINE / ACTIVITY CARD -->
-<table width="100%">
-  <tr>
-    <td bgcolor="#052321">
-      <strong>CONTRIBUTION SKYLINE</strong><br/>
-      <small>3D isometric activity view for <code>@SC-Createss</code></small><br/><br/>
-      <img src="https://ghchart.rshah.org/2dd4bf/SC-Createss" alt="SC-Createss Contribution Chart" width="100%" />
-    </td>
-  </tr>
-</table>
+<!-- 3D CONTRIBUTION GRAPH (Generate via GitHub Action below, or keep the fallback chart) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SC-Createss/SC-Createss/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://ghchart.rshah.org/2dd4bf/SC-Createss" alt="SC-Createss Contribution Activity" width="100%" />
+</picture>
 
-<!-- PROFILE SIGNAL / STATS ROW -->
-<table width="100%">
+<!-- TELEMETRY / STATS DECK -->
+<table>
   <tr>
-    <td width="50%" bgcolor="#062826">
-      <img src="https://github-readme-stats.vercel.app/api?username=SC-Createss&show_icons=true&hide_border=true&bg_color=062826&title_color=5eead4&icon_color=2dd4bf&text_color=e2e8f0&ring_color=2dd4bf" alt="GitHub Stats" width="100%" />
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=SC-Createss&show_icons=true&hide_border=true&bg_color=042f2e&title_color=5eead4&icon_color=2dd4bf&text_color=e2e8f0&ring_color=2dd4bf" alt="GitHub Stats" width="100%" />
     </td>
-    <td width="50%" bgcolor="#062826">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=SC-Createss&hide_border=true&background=062826&ring=2dd4bf&fire=5eead4&currStreakLabel=5eead4&sideNums=e2e8f0&currStreakNum=ffffff&dates=99f6e4" alt="GitHub Streak" width="100%" />
+    <td width="50%" align="center">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=SC-Createss&hide_border=true&background=042f2e&ring=2dd4bf&fire=5eead4&currStreakLabel=5eead4&sideNums=e2e8f0&currStreakNum=ffffff&dates=99f6e4" alt="GitHub Streak" width="100%" />
     </td>
   </tr>
 </table>
@@ -55,49 +43,111 @@
 
 ---
 
-## About Me
+## System Profile
 
-I am **Saloni Choudhary**, an **Aspiring Data Analyst** based in **Bhopal**, holding a **BCA degree (9.5 CGPA)**. I enjoy cleaning messy datasets, structuring relational data, and turning raw records into clear, actionable insights.
+<details open>
+<summary><kbd>about.json</kbd> — Identity, Academic Standing & Collaboration</summary>
+<br/>
 
-- **Focus Areas:** Data Cleaning, Exploratory Analysis, Data Modeling & Interactive Dashboards
-- **Collaboration:** Active GitHub collaboration experience
-- **Beyond Data:** Certified in sports—bringing consistency, teamwork, and discipline to analytics
-
----
-
-## Technical Skills & Tools
-
-| Category | Stack |
+| Field | Value |
 | :--- | :--- |
-| **Languages & Libraries** | ![Python](https://img.shields.io/badge/Python-042f2e?style=for-the-badge&logo=python&logoColor=2dd4bf) ![SQL](https://img.shields.io/badge/SQL-042f2e?style=for-the-badge&logo=postgresql&logoColor=2dd4bf) ![NumPy](https://img.shields.io/badge/NumPy-042f2e?style=for-the-badge&logo=numpy&logoColor=2dd4bf) ![HTML5](https://img.shields.io/badge/HTML5%20(Basics)-042f2e?style=for-the-badge&logo=html5&logoColor=2dd4bf) ![CSS3](https://img.shields.io/badge/CSS3%20(Basics)-042f2e?style=for-the-badge&logo=css3&logoColor=2dd4bf) |
-| **Databases & DBMS** | ![MySQL](https://img.shields.io/badge/MySQL-042f2e?style=for-the-badge&logo=mysql&logoColor=2dd4bf) ![MySQL Workbench](https://img.shields.io/badge/MySQL%20Workbench-042f2e?style=for-the-badge&logo=mysql&logoColor=2dd4bf) ![DBMS](https://img.shields.io/badge/DBMS-042f2e?style=for-the-badge&logo=databricks&logoColor=2dd4bf) |
-| **BI, Spreadsheets & Editors** | ![Excel](https://img.shields.io/badge/Excel-042f2e?style=for-the-badge&logo=microsoftexcel&logoColor=2dd4bf) ![Power BI](https://img.shields.io/badge/Power%20BI-042f2e?style=for-the-badge&logo=powerbi&logoColor=2dd4bf) ![VS Code](https://img.shields.io/badge/VS%20Code-042f2e?style=for-the-badge&logo=visualstudiocode&logoColor=2dd4bf) |
-| **Version Control & CLI** | ![Git Bash](https://img.shields.io/badge/Git%20Bash-042f2e?style=for-the-badge&logo=git&logoColor=2dd4bf) ![GitHub](https://img.shields.io/badge/GitHub-042f2e?style=for-the-badge&logo=github&logoColor=2dd4bf) |
+| **Name** | Saloni Choudhary |
+| **Role** | Aspiring Data Analyst |
+| **Location** | Bhopal, India |
+| **Education** | BCA — **9.5 CGPA** |
+| **Core Workflow** | Data cleaning, relational modeling, KPI reporting, collaborative Git workflows |
+| **Extracurriculars** | Certified in sports |
+
+</details>
 
 ---
 
-## Featured Projects
+## Tech Stack & Runtime Environment
 
-| Project | Summary | Tools |
-| :--- | :--- | :--- |
-| **[GenZ_Food_Delivery_Analytics](https://github.com/SC-Createss/GenZ_Food_Delivery_Analytics)** | End-to-end Excel analytics project on Gen-Z food delivery trends with a cleaned dataset, KPIs, PivotCharts, and slicers. | Excel · PivotCharts · Slicers |
-| **[India-Ecommerce-Lifecycle-BI](https://github.com/SC-Createss/India-Ecommerce-Lifecycle-BI)** | 5-page Power BI report on Indian B2C e-commerce sales, return/refund leakage, delivery, ratings, and star-schema DAX. | Power BI · DAX · Star Schema |
-| **[Workforce-Analysis-BI](https://github.com/SC-Createss/Workforce-Analysis-BI)** | Interactive Power BI dashboard across 162 employees covering salary distribution (avg 54.23K, min 29K, max 85K) and demographics. | Power BI · Workforce Analytics |
-| **[HANDLY-ECOMMERCE-SALES-DASHBOARD](https://github.com/SC-Createss/HANDLY-ECOMMERCE-SALES-DASHBOARD)** | Interactive e-commerce sales dashboard in Power BI for visual tracking and exploration. | Power BI · Sales Analytics |
-| **[STORE_TRACK](https://github.com/SC-Createss/STORE_TRACK)** | Store tracking repository for organizing and monitoring store records *(update exact stack once finalized)*. | Repository in progress |
+<table>
+  <tr>
+    <th align="left">Layer</th>
+    <th align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><kbd>Languages & Libs</kbd></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-042f2e?style=for-the-badge&logo=python&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/SQL-042f2e?style=for-the-badge&logo=postgresql&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/NumPy-042f2e?style=for-the-badge&logo=numpy&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/HTML5%20(Basics)-042f2e?style=for-the-badge&logo=html5&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/CSS3%20(Basics)-042f2e?style=for-the-badge&logo=css3&logoColor=2dd4bf" />
+    </td>
+  </tr>
+  <tr>
+    <td><kbd>Databases & DBMS</kbd></td>
+    <td>
+      <img src="https://img.shields.io/badge/MySQL-042f2e?style=for-the-badge&logo=mysql&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/MySQL%20Workbench-042f2e?style=for-the-badge&logo=mysql&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/DBMS-042f2e?style=for-the-badge&logo=databricks&logoColor=2dd4bf" />
+    </td>
+  </tr>
+  <tr>
+    <td><kbd>BI & Editors</kbd></td>
+    <td>
+      <img src="https://img.shields.io/badge/Excel-042f2e?style=for-the-badge&logo=microsoftexcel&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/Power%20BI-042f2e?style=for-the-badge&logo=powerbi&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/VS%20Code-042f2e?style=for-the-badge&logo=visualstudiocode&logoColor=2dd4bf" />
+    </td>
+  </tr>
+  <tr>
+    <td><kbd>CLI & VCS</kbd></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git%20Bash-042f2e?style=for-the-badge&logo=git&logoColor=2dd4bf" />
+      <img src="https://img.shields.io/badge/GitHub-042f2e?style=for-the-badge&logo=github&logoColor=2dd4bf" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Currently Learning & Education
+## Featured Repositories
 
-- **Learning:** Expanding Python data libraries beyond **NumPy**, plus deeper **SQL/MySQL**, **DBMS**, and **Power BI** modeling.
-- **Education:** **Bachelor of Computer Applications (BCA)** — **9.5 CGPA**.
-- **Extracurriculars:** Certified in sports.
+<details open>
+<summary><kbd>01</kbd> <strong>GenZ_Food_Delivery_Analytics</strong> — Excel Analytics & Cleaning</summary>
+<br/>
+End-to-end Excel data analytics project on Gen-Z food delivery trends, featuring a cleaned dataset, dynamic KPIs, PivotCharts, and cross-filtering slicers.<br/>
+<code>Excel</code> <code>PivotCharts</code> <code>Slicers</code> · <a href="https://github.com/SC-Createss/GenZ_Food_Delivery_Analytics">Repository →</a>
+</details>
+
+<details open>
+<summary><kbd>02</kbd> <strong>India-Ecommerce-Lifecycle-BI</strong> — Star Schema & DAX</summary>
+<br/>
+5-page Power BI report analyzing Indian B2C e-commerce sales, return and refund leakage, delivery performance, customer ratings, and strategic actions using a star schema and centralized DAX measures.<br/>
+<code>Power BI</code> <code>DAX</code> <code>Star Schema</code> · <a href="https://github.com/SC-Createss/India-Ecommerce-Lifecycle-BI">Repository →</a>
+</details>
+
+<details>
+<summary><kbd>03</kbd> <strong>Workforce-Analysis-BI</strong> — People & Compensation BI</summary>
+<br/>
+Interactive Microsoft Power BI dashboard analyzing workforce data across 162 employees, including salary distribution (avg 54.23K, min 29K, max 85K), job titles, gender, age groups, and cumulative trends.<br/>
+<code>Power BI</code> <code>Workforce Analytics</code> · <a href="https://github.com/SC-Createss/Workforce-Analysis-BI">Repository →</a>
+</details>
+
+<details>
+<summary><kbd>04</kbd> <strong>HANDLY-ECOMMERCE-SALES-DASHBOARD</strong> — Sales Tracking</summary>
+<br/>
+Interactive sales dashboard built using Power BI for visual sales exploration.<br/>
+<code>Power BI</code> <code>Sales Analytics</code> · <a href="https://github.com/SC-Createss/HANDLY-ECOMMERCE-SALES-DASHBOARD">Repository →</a>
+</details>
+
+<details>
+<summary><kbd>05</kbd> <strong>STORE_TRACK</strong> — Store Records & Tracking</summary>
+<br/>
+Store tracking repository for organizing and monitoring store records (update exact stack once finalized).<br/>
+<code>In Progress</code> · <a href="https://github.com/SC-Createss/STORE_TRACK">Repository →</a>
+</details>
 
 ---
 
-## Connect With Me
+## Active Roadmap
 
-<a href="https://github.com/SC-Createss">
-  <img src="https://img.shields.io/badge/GitHub-SC--Createss-042f2e?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="GitHub" />
-</a>
+```text
+[DONE]  BCA (9.5 CGPA) · Excel · Power BI · MySQL Workbench · Git Bash
+[ACTIVE] Python beyond NumPy · SQL/MySQL queries · DBMS modeling
+[NEXT]   End-to-end SQL + Python cleaning pipelines + public collab showcase
