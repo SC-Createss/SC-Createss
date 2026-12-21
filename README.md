@@ -1,6 +1,4 @@
-@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm SC-Createss</h1>
-<h3 align="center">Aspiring Data Analyst | Turning Raw Data into Actionable Insights 📊</h3>
+
 <h1 align="center">Hi 👋, I'm Saloni Choudhary</h1>
 <h3 align="center">Data Analytics Student | Learning Excel, Power BI, Python, SQL &amp; Git/GitHub 📊</h3>
 
