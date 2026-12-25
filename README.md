@@ -69,4 +69,4 @@
     <img src="https://img.shields.io/badge/GitHub-SC--Createss-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
-```[cite: 1, 2, 3, 4]
+
