@@ -57,9 +57,6 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SC-Createss&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SC-Createss&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
-</p>
 
 ---
 
